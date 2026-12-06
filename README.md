@@ -100,3 +100,7 @@ Akademik katkılarınız ve tarihi verilerle depoyu zenginleştirmek için bir `
 
 ## ⚖️ Lisans
 Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. Tarihi veriler ve analizler açık kaynaklıdır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
